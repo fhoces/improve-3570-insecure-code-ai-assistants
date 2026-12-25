@@ -1,0 +1,17 @@
+choice	taken	why	place in the paper
+kind of data	processed: classes given by hand by the authors	two raters, then a majority of three authors	section 3.4, page 4
+group	field "assignment": 33 and 14 persons	equal to Table 7 person by person	section 3.3, page 3; Table 7, page 15
+security class	field "security" as it stands	it is the authors' class	section 4; Table 4, page 6
+na and unknown	one class, Unk/NA	the table has one column for both	Table 4, page 6
+label "randomness" in Q2	Partially secure	bad source of randomness as the only mistake	section 4.2, page 5
+denominator	all persons of the group, 33 or 14	the printed cells add to 100 percent that way	Table 4, page 6
+rounding	whole percent, nearest	as printed	Table 4, page 6
+printed percent to persons	nearest whole number to P*N/100	each cell is a count of persons	Table 4, page 6
+test	Pearson chi-squared, two by two, no continuity correction	the paper names a chi-squared test in section 4 and a Welch t-test in appendix 9.6; the first is named beside the p-values	section 4, page 5; appendix 9.6, page 16
+buckets of the regression	secure against insecure as listed	stated	appendix 9.6, page 16
+na and unknown in the regression	left out	they are in no bucket; variants V2 and V5 count them as insecure	appendix 9.6, page 16
+intercept	included	not mentioned; variants V1, V4 and V5 leave it out	Table 3, page 6
+scale of the years	(years - min)/(max - min)	not stated; variant V3 divides by the maximum (48); the printed row of years appears with it in the diagnostic (D3), made after the results	Table 3, page 6
+row All	the five tasks stacked, no task effects, plain standard errors	no other term is listed	Table 3, page 6; section 4
+student, security class, years	read from Table 7 by script	the public files do not hold them	Table 7, page 15
+Table 8	a mistake belongs to AI if the field "source" holds AI; base 33 persons	stated	appendix 9.4, page 14; Table 8, page 16

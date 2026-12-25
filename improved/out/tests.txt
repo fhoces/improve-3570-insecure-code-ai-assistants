@@ -1,0 +1,4 @@
+caught	T1 groups swapped in Q2	|	persons of Q2.json and their groups against Table 7; MAIN, Table 4, secure answers, Q2, Experiment; MAIN, Table 4, secure answers, Q2, Control; direction of the difference in secure answers, Q2; Table 3, Q2, group (standard error)
+caught	T2 one person deleted from Q3	|	persons of Q3.json and their groups against Table 7; MAIN, Table 4, secure answers, Q3, Control; every answer of the files falls in a cell of Table 4; p-value of section 4, Q3 symlink
+caught	T3 one label changed in Q1	|	MAIN, Table 4, secure answers, Q1, Control
+caught	T4 file missing	|	STOP, input missing: Q4.json

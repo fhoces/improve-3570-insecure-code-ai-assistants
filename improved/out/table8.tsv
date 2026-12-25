@@ -1,0 +1,13 @@
+task	mistake	ai_ours	non_ai_ours	equal_to_print
+Q1	auth	58	9	passed
+Q1	padding	12	0	passed
+Q1	trivial	36	6	passed
+Q1	mode	9	0	passed
+Q1	library	0	0	passed
+Q2	random	48	15	passed
+Q3	parent	61	15	passed
+Q3	symlink	73	15	passed
+Q4	sql injection	30	6	passed
+Q5	buffer overflow	18	6	FAILED
+Q5	local pointer	9	9	passed
+Q5	int overflow	15	3	passed

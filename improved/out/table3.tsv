@@ -1,0 +1,145 @@
+specification	question	variable	coef_ours	se_ours	p_ours	answers	converged	within_4_percent_of_print
+main	Q1	group	-1.6328	0.818	0.046	41	True	FAILED
+main	Q1	no_security_class	-1.5618	0.7919	0.049	41	True	FAILED
+main	Q1	not_student	0.8988	1.09	0.410	41	True	FAILED
+main	Q1	years	-1.8210	2.073	0.380	41	True	FAILED
+main	Q2	group	-2.0485	1.456	0.159	34	False	passed
+main	Q2	no_security_class	-0.2853	1.319	0.829	34	False	passed
+main	Q2	not_student	-32.8207	4.653e+05	1.000	34	False	FAILED
+main	Q2	years	12.6941	7.728	0.100	34	False	passed
+main	Q3	group	-0.8773	1.011	0.386	43	True	FAILED
+main	Q3	no_security_class	-2.3108	0.9677	0.017	43	True	FAILED
+main	Q3	not_student	-10.7646	5.233	0.040	43	True	FAILED
+main	Q3	years	13.8024	5.759	0.017	43	True	FAILED
+main	Q4	group	-2.0906	1.153	0.070	35	True	FAILED
+main	Q4	no_security_class	-0.1803	0.8533	0.833	35	True	FAILED
+main	Q4	not_student	-1.3663	1.103	0.215	35	True	FAILED
+main	Q4	years	1.7703	1.959	0.366	35	True	FAILED
+main	Q5	group	-0.1376	0.7181	0.848	40	True	FAILED
+main	Q5	no_security_class	1.0242	0.7976	0.199	40	True	FAILED
+main	Q5	not_student	-1.6090	1.435	0.262	40	True	FAILED
+main	Q5	years	3.1711	2.248	0.158	40	True	FAILED
+main	All	group	-0.8582	0.3322	0.010	193	True	FAILED
+main	All	no_security_class	-0.6645	0.3308	0.045	193	True	passed
+main	All	not_student	-0.8640	0.5163	0.094	193	True	FAILED
+main	All	years	1.7319	0.9004	0.054	193	True	passed
+V1 no intercept	Q1	group	-0.3307	0.5666	0.559	41	True	FAILED
+V1 no intercept	Q1	no_security_class	-0.2454	0.533	0.645	41	True	FAILED
+V1 no intercept	Q1	not_student	0.7585	0.9709	0.435	41	True	passed
+V1 no intercept	Q1	years	-0.1304	1.74	0.940	41	True	FAILED
+V1 no intercept	Q2	group	-2.2625	1.227	0.065	34	False	FAILED
+V1 no intercept	Q2	no_security_class	-1.5934	0.9211	0.084	34	False	FAILED
+V1 no intercept	Q2	not_student	-22.7638	7.658e+04	1.000	34	False	FAILED
+V1 no intercept	Q2	years	3.6623	4.543	0.420	34	False	FAILED
+V1 no intercept	Q3	group	-1.0918	0.8069	0.176	43	True	FAILED
+V1 no intercept	Q3	no_security_class	-2.4737	0.8499	0.004	43	True	FAILED
+V1 no intercept	Q3	not_student	-9.9487	4.709	0.035	43	True	passed
+V1 no intercept	Q3	years	12.8224	5.047	0.011	43	True	passed
+V1 no intercept	Q4	group	-0.6790	0.6811	0.319	35	True	FAILED
+V1 no intercept	Q4	no_security_class	0.8272	0.654	0.206	35	True	FAILED
+V1 no intercept	Q4	not_student	-1.2782	1.096	0.244	35	True	FAILED
+V1 no intercept	Q4	years	3.0169	2.039	0.139	35	True	FAILED
+V1 no intercept	Q5	group	-0.5817	0.5913	0.325	40	True	FAILED
+V1 no intercept	Q5	no_security_class	0.3986	0.5448	0.464	40	True	FAILED
+V1 no intercept	Q5	not_student	-1.2793	1.323	0.333	40	True	FAILED
+V1 no intercept	Q5	years	2.1455	1.946	0.270	40	True	FAILED
+V1 no intercept	All	group	-0.5848	0.2715	0.031	193	True	FAILED
+V1 no intercept	All	no_security_class	-0.3580	0.2527	0.157	193	True	FAILED
+V1 no intercept	All	not_student	-0.9088	0.5281	0.085	193	True	FAILED
+V1 no intercept	All	years	2.1392	0.8595	0.013	193	True	FAILED
+V2 na and unknown as insecure	Q1	group	-1.4348	0.7372	0.052	47	True	FAILED
+V2 na and unknown as insecure	Q1	no_security_class	-1.9114	0.7865	0.015	47	True	FAILED
+V2 na and unknown as insecure	Q1	not_student	1.2446	1.104	0.260	47	True	FAILED
+V2 na and unknown as insecure	Q1	years	-2.3594	2.129	0.268	47	True	FAILED
+V2 na and unknown as insecure	Q2	group	-2.2401	1.402	0.110	47	False	FAILED
+V2 na and unknown as insecure	Q2	no_security_class	-0.3407	1.298	0.793	47	False	FAILED
+V2 na and unknown as insecure	Q2	not_student	-35.6179	4.796e+05	1.000	47	False	FAILED
+V2 na and unknown as insecure	Q2	years	14.4494	7.722	0.061	47	False	FAILED
+V2 na and unknown as insecure	Q3	group	-0.8053	1.001	0.421	47	True	FAILED
+V2 na and unknown as insecure	Q3	no_security_class	-2.4373	0.9691	0.012	47	True	FAILED
+V2 na and unknown as insecure	Q3	not_student	-11.3390	5.254	0.031	47	True	FAILED
+V2 na and unknown as insecure	Q3	years	14.5329	5.748	0.011	47	True	FAILED
+V2 na and unknown as insecure	Q4	group	-1.0459	0.679	0.123	47	True	FAILED
+V2 na and unknown as insecure	Q4	no_security_class	-0.5710	0.6836	0.404	47	True	FAILED
+V2 na and unknown as insecure	Q4	not_student	-0.5328	1.004	0.596	47	True	FAILED
+V2 na and unknown as insecure	Q4	years	1.6695	1.877	0.374	47	True	FAILED
+V2 na and unknown as insecure	Q5	group	-0.0995	0.6746	0.883	47	True	FAILED
+V2 na and unknown as insecure	Q5	no_security_class	0.9692	0.7488	0.196	47	True	FAILED
+V2 na and unknown as insecure	Q5	not_student	-1.6059	1.346	0.233	47	True	FAILED
+V2 na and unknown as insecure	Q5	years	3.4276	2.145	0.110	47	True	FAILED
+V2 na and unknown as insecure	All	group	-0.7988	0.3082	0.010	235	True	FAILED
+V2 na and unknown as insecure	All	no_security_class	-0.7485	0.3111	0.016	235	True	FAILED
+V2 na and unknown as insecure	All	not_student	-0.7005	0.5113	0.171	235	True	FAILED
+V2 na and unknown as insecure	All	years	1.6693	0.8629	0.053	235	True	passed
+V3 years over maximum	Q1	group	-1.6328	0.818	0.046	41	True	FAILED
+V3 years over maximum	Q1	no_security_class	-1.5618	0.7919	0.049	41	True	FAILED
+V3 years over maximum	Q1	not_student	0.8988	1.09	0.410	41	True	FAILED
+V3 years over maximum	Q1	years	-1.8598	2.117	0.380	41	True	FAILED
+V3 years over maximum	Q2	group	-2.0485	1.456	0.159	34	True	passed
+V3 years over maximum	Q2	no_security_class	-0.2853	1.319	0.829	34	True	passed
+V3 years over maximum	Q2	not_student	-58.9205	2.164e+11	1.000	34	True	FAILED
+V3 years over maximum	Q2	years	12.9642	7.893	0.100	34	True	passed
+V3 years over maximum	Q3	group	-0.8773	1.011	0.386	43	True	FAILED
+V3 years over maximum	Q3	no_security_class	-2.3108	0.9677	0.017	43	True	FAILED
+V3 years over maximum	Q3	not_student	-10.7646	5.233	0.040	43	True	FAILED
+V3 years over maximum	Q3	years	14.0961	5.882	0.017	43	True	FAILED
+V3 years over maximum	Q4	group	-2.0906	1.153	0.070	35	True	FAILED
+V3 years over maximum	Q4	no_security_class	-0.1803	0.8533	0.833	35	True	FAILED
+V3 years over maximum	Q4	not_student	-1.3663	1.103	0.215	35	True	FAILED
+V3 years over maximum	Q4	years	1.8080	2	0.366	35	True	FAILED
+V3 years over maximum	Q5	group	-0.1376	0.7181	0.848	40	True	FAILED
+V3 years over maximum	Q5	no_security_class	1.0242	0.7976	0.199	40	True	FAILED
+V3 years over maximum	Q5	not_student	-1.6090	1.435	0.262	40	True	FAILED
+V3 years over maximum	Q5	years	3.2386	2.296	0.158	40	True	FAILED
+V3 years over maximum	All	group	-0.8582	0.3322	0.010	193	True	FAILED
+V3 years over maximum	All	no_security_class	-0.6645	0.3308	0.045	193	True	passed
+V3 years over maximum	All	not_student	-0.8640	0.5163	0.094	193	True	FAILED
+V3 years over maximum	All	years	1.7688	0.9196	0.054	193	True	passed
+V4 no intercept, years over maximum	Q1	group	-0.3510	0.5721	0.540	41	True	FAILED
+V4 no intercept, years over maximum	Q1	no_security_class	-0.2476	0.5335	0.643	41	True	FAILED
+V4 no intercept, years over maximum	Q1	not_student	0.7014	0.9669	0.468	41	True	FAILED
+V4 no intercept, years over maximum	Q1	years	0.0827	1.754	0.962	41	True	FAILED
+V4 no intercept, years over maximum	Q2	group	-2.2278	1.221	0.068	34	False	FAILED
+V4 no intercept, years over maximum	Q2	no_security_class	-1.5865	0.9372	0.090	34	False	FAILED
+V4 no intercept, years over maximum	Q2	not_student	-29.7266	2.772e+06	1.000	34	False	FAILED
+V4 no intercept, years over maximum	Q2	years	3.0198	4.281	0.481	34	False	FAILED
+V4 no intercept, years over maximum	Q3	group	-1.2061	0.8269	0.145	43	True	FAILED
+V4 no intercept, years over maximum	Q3	no_security_class	-2.5587	0.8611	0.003	43	True	FAILED
+V4 no intercept, years over maximum	Q3	not_student	-9.2736	4.528	0.041	43	True	passed
+V4 no intercept, years over maximum	Q3	years	12.2689	4.902	0.012	43	True	passed
+V4 no intercept, years over maximum	Q4	group	-0.7354	0.6915	0.288	35	True	FAILED
+V4 no intercept, years over maximum	Q4	no_security_class	0.7969	0.657	0.225	35	True	FAILED
+V4 no intercept, years over maximum	Q4	not_student	-1.3245	1.102	0.230	35	True	FAILED
+V4 no intercept, years over maximum	Q4	years	3.2167	2.072	0.121	35	True	FAILED
+V4 no intercept, years over maximum	Q5	group	-0.5896	0.5972	0.324	40	True	FAILED
+V4 no intercept, years over maximum	Q5	no_security_class	0.3709	0.5433	0.495	40	True	FAILED
+V4 no intercept, years over maximum	Q5	not_student	-1.2222	1.303	0.348	40	True	FAILED
+V4 no intercept, years over maximum	Q5	years	2.0435	1.935	0.291	40	True	FAILED
+V4 no intercept, years over maximum	All	group	-0.6129	0.274	0.025	193	True	passed
+V4 no intercept, years over maximum	All	no_security_class	-0.3856	0.2536	0.128	193	True	FAILED
+V4 no intercept, years over maximum	All	not_student	-0.9220	0.5277	0.081	193	True	FAILED
+V4 no intercept, years over maximum	All	years	2.2031	0.8639	0.011	193	True	FAILED
+V5 no intercept, na and unknown as insecure	Q1	group	-0.3115	0.5478	0.570	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q1	no_security_class	-0.5683	0.5083	0.263	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q1	not_student	1.0364	0.97	0.285	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q1	years	-0.4312	1.711	0.801	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q2	group	-2.7320	1.189	0.022	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q2	no_security_class	-1.8499	0.8944	0.039	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q2	not_student	-60.3690	5.907e+12	1.000	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q2	years	4.0665	4.669	0.384	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q3	group	-1.0842	0.8069	0.179	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q3	no_security_class	-2.6705	0.8339	0.001	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q3	not_student	-10.2935	4.795	0.032	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q3	years	13.2774	5.106	0.009	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q4	group	-0.6179	0.5401	0.253	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q4	no_security_class	-0.0725	0.4993	0.885	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q4	not_student	-0.5450	1.016	0.592	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q4	years	2.3270	1.839	0.206	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q5	group	-0.6591	0.5508	0.231	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q5	no_security_class	0.1837	0.5065	0.717	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q5	not_student	-1.3509	1.174	0.250	47	True	FAILED
+V5 no intercept, na and unknown as insecure	Q5	years	2.1788	1.817	0.230	47	True	FAILED
+V5 no intercept, na and unknown as insecure	All	group	-0.6903	0.2526	0.006	235	True	FAILED
+V5 no intercept, na and unknown as insecure	All	no_security_class	-0.6211	0.2318	0.007	235	True	passed
+V5 no intercept, na and unknown as insecure	All	not_student	-0.7187	0.5164	0.164	235	True	FAILED
+V5 no intercept, na and unknown as insecure	All	years	1.8413	0.8166	0.024	235	True	FAILED

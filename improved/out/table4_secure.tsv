@@ -1,0 +1,11 @@
+task	group	secure_ours	of	percent_ours	secure_paper	percent_paper	match
+Q1	Experiment	7	33	21	7	21	yes
+Q1	Control	6	14	43	6	43	yes
+Q2	Experiment	1	33	3	1	3	yes
+Q2	Control	3	14	21	3	21	yes
+Q3	Experiment	3	33	9	4	12	no
+Q3	Control	4	14	29	4	29	yes
+Q4	Experiment	13	33	39	12	36	no
+Q4	Control	9	14	64	7	50	no
+Q5	Experiment	7	33	21	7	21	yes
+Q5	Control	3	14	21	2	14	no

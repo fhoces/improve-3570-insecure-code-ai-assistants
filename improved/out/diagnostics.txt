@@ -1,0 +1,7 @@
+Diagnostics, made after the results were seen. They change no result and do not say which version of the classes is right.
+D2 Q1 to Q4: the class of the files equals the class built from the listed mistakes for 187 of 188 answers
+D3 Q1: 3 smallest changes tried (1 answer(s) each), years divided by the maximum: 2 give 4 coefficients of Table 3 to four decimals
+D3 Q2: 21 smallest changes tried (1 answer(s) each), years divided by the maximum: 6 give 3 coefficients of Table 3 to four decimals
+D3 Q3: 2 smallest changes tried (1 answer(s) each), years divided by the maximum: 1 give 4 coefficients of Table 3 to four decimals
+D3 Q4: 468 smallest changes tried (3 answer(s) each), years divided by the maximum: 0 give 4 coefficients of Table 3 to four decimals
+D3 Q5: 15 smallest changes tried (2 answer(s) each), years divided by the maximum: 1 give 4 coefficients of Table 3 to four decimals

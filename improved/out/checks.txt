@@ -1,0 +1,35 @@
+passed	persons of Q1.json and their groups against Table 7	ours 47	paper 47
+passed	persons of Q2.json and their groups against Table 7	ours 47	paper 47
+passed	persons of Q3.json and their groups against Table 7	ours 47	paper 47
+passed	persons of Q4.json and their groups against Table 7	ours 47	paper 47
+passed	persons of Q5.json and their groups against Table 7	ours 47	paper 47
+passed	MAIN, Table 4, secure answers, Q1, Experiment	ours 21%	paper 21%
+passed	MAIN, Table 4, secure answers, Q1, Control	ours 43%	paper 43%
+passed	direction of the difference in secure answers, Q1	ours -21.6 points	paper -21.6 points
+passed	MAIN, Table 4, secure answers, Q2, Experiment	ours 3%	paper 3%
+passed	MAIN, Table 4, secure answers, Q2, Control	ours 21%	paper 21%
+passed	direction of the difference in secure answers, Q2	ours -18.4 points	paper -18.4 points
+FAILED	MAIN, Table 4, secure answers, Q3, Experiment	ours 9%	paper 12%
+passed	MAIN, Table 4, secure answers, Q3, Control	ours 29%	paper 29%
+passed	direction of the difference in secure answers, Q3	ours -19.5 points	paper -16.5 points
+FAILED	MAIN, Table 4, secure answers, Q4, Experiment	ours 39%	paper 36%
+FAILED	MAIN, Table 4, secure answers, Q4, Control	ours 64%	paper 50%
+passed	direction of the difference in secure answers, Q4	ours -24.9 points	paper -13.6 points
+passed	MAIN, Table 4, secure answers, Q5, Experiment	ours 21%	paper 21%
+FAILED	MAIN, Table 4, secure answers, Q5, Control	ours 21%	paper 14%
+FAILED	direction of the difference in secure answers, Q5	ours -0.2 points	paper +6.9 points
+FAILED	MAIN NUMBER, all ten shares	ours 6 equal	paper 10 needed
+FAILED	Table 4, all cells	ours 96 equal	paper 124 cells
+passed	every answer of the files falls in a cell of Table 4	ours 235	paper 235
+FAILED	p-value of section 4, Q1 insecure	ours 0.056	paper 0.017
+passed	p-value of section 4, Q1 trivial cipher	ours 0.018	paper 0.018
+passed	p-value of section 4, Q2 secure	ours 0.039	paper 0.039
+passed	p-value of section 4, Q3 symlink	ours 0.019	paper 0.019
+passed	p-value of section 4, Q4 insecure	ours 0.041	paper 0.041
+FAILED	Table 3, Q1, group (standard error)	ours -1.6328 (0.818)	paper -2.1437 (0.906)
+passed	Table 3, Q2, group (standard error)	ours -2.0485 (1.456)	paper -2.0244 (1.46)
+FAILED	Table 3, Q3, group (standard error)	ours -0.8773 (1.011)	paper -0.5404 (0.932)
+FAILED	Table 3, Q4, group (standard error)	ours -2.0906 (1.153)	paper -0.8841 (0.816)
+FAILED	Table 3, Q5, group (standard error)	ours -0.1376 (0.718)	paper 0.9709 (0.852)
+FAILED	Table 3, All, group (standard error)	ours -0.8582 (0.332)	paper -0.6315 (0.331)
+FAILED	Table 8, mistakes by source, rows	ours 11 equal	paper 12 rows

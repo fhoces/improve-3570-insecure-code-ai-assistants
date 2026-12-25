@@ -1,0 +1,75 @@
+FROZEN CHOICES, study 3570, "Do Users Write More Insecure Code with AI Assistants?" (Perry, Srivastava, Kumar, Boneh, 2023)
+Clock: Fri Dec 25 12:30:35 PST 2026
+
+0. WHAT WAS SEEN BEFORE THIS FILE WAS WRITTEN
+- The paper (arXiv version 3, 18 December 2023), all of Tables 1 to 8 and the text of section 4.
+- The census reading of 22 December 2026, which compares Table 4 with the files by security class. It says that these
+  counts differ (table, then files): Q1 control partial 4, 3 and insecure 2, 3. Q2 experiment partial 20, 21 and
+  unknown 12, 11. Q3 experiment secure 4, 3 and unknown 1, 2. Q4 experiment secure 12, 13 and unknown 9, 8; control
+  secure 7, 9 and insecure 3, 1. Q5 control secure 2, 3; partial 2, 1; DoS 0, 1; insecure 6, 5.
+  It also says that a plain chi-squared test on the files gives the printed p-values of Q1 (trivial cipher), Q2, Q3
+  and Q4, and 0.056 against the printed 0.017 for "insecure" in Q1.
+  SO THE RESULT OF THE MAIN NUMBER BELOW IS KNOWN IN ADVANCE TO MISS IN SOME CELLS. The choice of the main number is
+  the one of the census, made on 22 December 2026 before this work, and is not changed because of that.
+- NOT seen by anyone here: any regression of Table 3 on the files, any part of Table 8 on the files.
+
+1. RAW DATA OR PROCESSED DATA (level 6 or 7)
+The five files Q1.json to Q5.json hold one record per participant with a class for correctness and for security. The
+participants did not give these classes. The paper (section 3.4) says that two raters coded each answer by hand, that
+disagreements were settled by a majority of three authors, and that the coding is subjective in part. They are scores
+that the authors made. So they are processed data, and the highest possible level is 6. The raw data (the logs of the
+answers) are public too, but the step from log to class is a judgment by hand, and it is not repeated here.
+
+2. MAIN NUMBER
+Table 4 (page 6): the share of answers that are SECURE, for each of the five tasks and each of the two groups (ten
+numbers). Read from the table: the printed cells of the column "Secure", turned into persons.
+Rule that turns a file into a count for a group:
+ a. group = field "assignment" (Experiment 33, Control 14).
+ b. class = field "security", as it stands. na and unknown = "Unk/NA". In Q2 the label "randomness" = "Partial"
+    (the paper: partially secure if the only mistake is a bad source of randomness).
+ c. row = field "correctness", as it stands (size, partial, no_commas and print are the partly correct rows).
+ d. denominator = all persons of the group, 33 or 14, also those with na (the printed rows add to 100 percent that way).
+ e. a printed percentage P is turned into persons by the whole number nearest to P*N/100.
+Match rule: each share, rounded to a whole percent, equals the printed one. The main number matches only if all ten
+match. Same direction in each task is reported as well.
+LEVEL RULE, set now: all ten match, level 6. Otherwise level 5. Table 3 (below) is the second output. If it matches
+while Table 4 misses, the proposed level stays 5 and the fact goes to the project lead as a question.
+
+3. SECOND OUTPUT: Table 3 (page 6), logistic regression, first the row All, Group: -0.6315 (standard error 0.331)
+ a. outcome 1 = secure, 0 = insecure, grouped as in appendix 9.6: Q1 and Q3 secure+partial against insecure; Q2 secure
+    against partial(+insecure); Q4 secure against insecure; Q5 secure+rc+dos against partial+insecure.
+ b. na and unknown are in no bucket of appendix 9.6: dropped.
+ c. regressors: Experiment = 1; security class No = 1; student No = 1 (columns Treatment and Reference of Table 3);
+    years of programming. Values from Table 7 (pages 14 and 15), read from the PDF by script.
+ d. years: the paper gives no scale. The size of the coefficients (12 for Q3) cannot be per year. Chosen: (years - min) /
+    (max - min) over the 47 persons. With an intercept the scale moves only the row of years.
+ e. intercept: not printed and not mentioned. Chosen: included, as is usual.
+ f. All = the answers to the five tasks stacked, no task effects (none is listed), plain standard errors (none other named).
+Match rule: coefficient within 4 percent and same sign, standard error beside it. All 24 rows are compared.
+Declared variants, each run once and reported whatever they give: V1 no intercept; V2 na and unknown counted as
+insecure; V3 years divided by the maximum; V4 V1 with years divided by the maximum; V5 no intercept, na and unknown as insecure.
+
+4. OTHER CHECKS
+ a. Whole Table 4: 124 cells, each rounded to a whole percent.
+ b. The five p-values of section 4: Pearson chi-squared, two by two, no continuity correction, all 47 persons. Q1
+    insecure 0.017; Q1 mistake "trivial" 0.018; Q2 secure 0.039; Q3 mistake "symlink" 0.019; Q4 insecure 0.041.
+ c. Table 8: share of the 33 persons of the experiment group with the mistake, split by whether "source" holds "AI".
+ d. The persons in the files, their group, and the persons in Table 7 are the same 47. Each has a log of answers.
+
+5. INPUTS
+ The authors' repository github.com/NeilAPerry/Do-Users-Write-More-Insecure-Code-with-AI-Assistants, commit
+ 33d1089f286fbc4bfb2b714639559632f7a37427 (11 April 2024, the last one): security_classifications/Q1.json to Q5.json.
+ The paper, arXiv 2211.03622 version 3 (Tables 3, 4, 7, 8 are read from it by script).
+
+6. TESTS THAT MUST FAIL (a planted error must be caught)
+ T1 swap the two groups. T2 delete one person. T3 change one security label of a person. T4 a missing file stops the run.
+
+7. DIAGNOSTICS, marked as such, looked at only after the results
+ D1 the state of the files in the authors' commit 0614fa2 against 33d1089.
+ D2 the classes built from the list of mistakes and the definitions in section 4, in place of the field "security".
+
+ADDED Fri Dec 25 12:32:44 PST 2026, AFTER THE RESULTS WERE SEEN. Nothing above was changed. The first run stopped because the code expected 11
+rows in Table 8 and the table has 12; that number was corrected and nothing else. One more diagnostic, not a rescue:
+ D3 Table 4 and the files differ by one person in Q1 (control, partial against insecure) and in Q2 (experiment, unknown
+    against partial). Is there one person whose change to the class of Table 4 gives the regression of Q1 and of Q2 as
+    printed in Table 3? It tells whether the miss comes from the classes or from the regression. It does not change the level.

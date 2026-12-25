@@ -1,0 +1,4 @@
+pymupdf==1.27.2
+statsmodels==0.14.6
+scipy==1.13.1
+numpy==1.26.4
