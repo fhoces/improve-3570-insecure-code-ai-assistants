@@ -5,14 +5,14 @@
 | Study | Do Users Write More Insecure Code with AI Assistants? |
 | Authors | Neil Perry, Megha Srivastava, Deepak Kumar, Dan Boneh, 2023 |
 | Version used | arXiv version 3 (18 December 2023), https://arxiv.org/abs/2211.03622v3, the full version of the paper at ACM CCS 2023 |
-| Census score before | 4 of 7: code not published |
-| Census score after | 5 of 7: runs from the public files, the main number differs; mark "our code" |
+| Census score before | 3 of 6: code not published |
+| Census score after | 4 of 6: runs from the public files, the main number differs; mark "our code" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 3.68 dollars at API list prices: 1.68 for the searches, the code and its checks and 2.00 for the second check and this repository |
 
 ## 1. Summary
-The authors published how each answer was classified, but no code for their tables. This repository adds code that goes from those files to Tables 3, 4 and 8 and to the p-values in the text. The chain runs, but the counts from the public files differ from the printed table for single participants. 6 of the 10 shares of secure answers are equal, so the main number is not matched and the score is 5.
+The authors published how each answer was classified, but no code for their tables. This repository adds code that goes from those files to Tables 3, 4 and 8 and to the p-values in the text. The chain runs, but the counts from the public files differ from the printed table for single participants. 6 of the 10 shares of secure answers are equal, so the main number is not matched and the score is 4.
 
 ## 2. What the authors published
 - Their repository, https://github.com/NeilAPerry/Do-Users-Write-More-Insecure-Code-with-AI-Assistants, last changed on 11 April 2024. It holds the study interface, the logs of the participants and five files with the class of each answer for correctness and security, and five files that list the mistakes. It holds no code for a table, a test or a regression.
